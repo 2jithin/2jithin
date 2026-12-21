@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:1f6feb,100:58a6ff&height=220&section=header&text=Jithin%20C&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Platform%20DevOps%20%7C%20Cloud%20Engineer&descAlignY=58&descSize=22" width="100%" alt="Jithin C — Platform DevOps | Cloud Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b1220,45:123056,100:1f6feb&height=210&section=header&text=Jithin%20C&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Platform%20DevOps%20%7C%20Cloud%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Jithin C — Platform DevOps | Cloud Engineer" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=58A6FF&center=true&vCenter=true&width=720&lines=Platform+Engineering;Kubernetes+%26+GitOps;IaC+with+Terraform+%26+Pulumi;Cloud+Security+%26+Observability" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=650&color=58A6FF&center=true&vCenter=true&width=780&lines=Platform+Engineering;Kubernetes+%26+GitOps;IaC%3A+Terraform+%2C+OpenTofu+%26+Pulumi;Linux+%26+Windows+Automation;Pipeline+YAML+%26+GitHub+Actions;Cloud+Security+%26+Observability" alt="Typing animation" />
 </a>
 
 <p>
@@ -14,25 +14,56 @@
   <img src="https://img.shields.io/github/followers/2jithin?style=for-the-badge&color=1f6feb&label=Followers" alt="GitHub followers" />
 </p>
 
+<p><strong>AWS · Azure · Kubernetes · Terraform · OpenTofu · Pulumi · GitHub Actions · Linux · Windows</strong></p>
+
 </div>
 
 ---
 
 ## About me
 
-I design and operate **platform foundations** that let product teams ship safely on **AWS** and **Azure**. My work sits at the intersection of infrastructure-as-code, Kubernetes, delivery pipelines, and the security and cost signals that keep production healthy.
+I build **platform foundations** that help product teams ship safely on **AWS** and **Azure**. The work covers infrastructure-as-code, Kubernetes, delivery pipelines, host automation, and the security and cost signals that keep production healthy.
 
-- Build **golden paths** for services: cluster baselines, ingress, secrets, and repeatable deploy patterns
-- Provision cloud estates with **Terraform** and **Pulumi**, including networking, compute, and HA topologies
-- Run **CI/CD and GitOps** with Jenkins, GitHub Actions, and Argo CD so environments stay declarative
-- Treat **FinOps and SecOps** as platform features: cost visibility, Defender posture, and least-privilege identity
-- Instrument platforms with **Prometheus, Grafana, and Datadog** for reliability and incident response
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Platform and cloud</strong><br/>
+      Golden paths for services, cluster baselines, ingress, secrets, and repeatable deploy patterns across AWS and Azure.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Infrastructure as code</strong><br/>
+      Cloud estates with Terraform, OpenTofu, and Pulumi, including networking, compute, and HA topologies.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Delivery and GitOps</strong><br/>
+      CI/CD with Jenkins, GitHub Actions, pipeline YAML, and Argo CD so environments stay declarative.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Host automation</strong><br/>
+      Linux administration and automation with Bash and Ansible, plus Windows automation with PowerShell.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Security and cost</strong><br/>
+      FinOps and SecOps as platform features: cost visibility, Defender posture, and least-privilege identity.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Observability</strong><br/>
+      Prometheus, Grafana, and Datadog for reliability, alerting, and incident response.
+    </td>
+  </tr>
+</table>
 
-**Focus areas:** Platform Engineering · Kubernetes · GitOps · Multi-cloud IaC · CI/CD · Cloud Security · Observability
+**Focus areas:** Platform Engineering · Kubernetes · GitOps · Multi-cloud IaC · Pipeline YAML · Linux and Windows automation · Cloud Security · Observability
 
 ---
 
 ## Tech stack
+
+<div align="center">
 
 **Cloud**
 
@@ -45,19 +76,25 @@ I design and operate **platform foundations** that let product teams ship safely
   <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
 </p>
 
-**IaC and configuration**
+**Infrastructure as code**
 
 <p>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=terraform,ansible" alt="IaC" /></a>
+  <img src="https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black" alt="OpenTofu" />
   <img src="https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white" alt="Pulumi" />
 </p>
 
-**CI/CD and GitOps**
+**Pipelines, YAML, and GitOps**
 
 <p>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=jenkins,githubactions" alt="CI/CD" /></a>
+  <img src="https://img.shields.io/badge/Pipeline%20YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="Pipeline YAML" />
   <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
 </p>
+
+**Linux administration and Windows automation**
+
+[![Systems](https://skillicons.dev/icons?i=linux,bash,ansible,windows,powershell)](https://skillicons.dev)
 
 **Observability**
 
@@ -69,9 +106,11 @@ I design and operate **platform foundations** that let product teams ship safely
 **Languages**
 
 <p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,go,bash,java" alt="Languages" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,go,rust,bash,java" alt="Languages" /></a>
   <img src="https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white" alt="Groovy" />
 </p>
+
+</div>
 
 ---
 
@@ -84,6 +123,7 @@ I design and operate **platform foundations** that let product teams ship safely
 | [azureBlueGreenMultiCluster](https://github.com/2jithin/azureBlueGreenMultiCluster) | Kubernetes blue/green delivery across clusters with Layer 7 traffic control |
 | [ingresscontroller-nginx](https://github.com/2jithin/ingresscontroller-nginx) | NGINX Ingress Controller routing: host/path rules, TLS, and service exposure |
 | [tf-aws](https://github.com/2jithin/tf-aws) | Terraform AWS VPC with public/private subnets, IGW, NAT, and EC2 |
+| [ansiblejenkins](https://github.com/2jithin/ansiblejenkins) | Ansible playbook automation for Jenkins installation and host setup |
 | [Project_TAAJK](https://github.com/2jithin/Project_TAAJK) | Terraform AWS environment with VPC, bastion, and Docker-ready compute |
 | [az-ha-setup](https://github.com/2jithin/az-ha-setup) | Terraform Azure baseline: resource group, VNet, load balancer, and VM |
 
@@ -93,10 +133,10 @@ I design and operate **platform foundations** that let product teams ship safely
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=2jithin&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2jithin&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=2jithin&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2jithin&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=2jithin&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=2jithin&hide_border=true&theme=tokyonight&background=0d1117" alt="GitHub streak" />
 
 </div>
 
@@ -126,4 +166,4 @@ GitHub: [@2jithin](https://github.com/2jithin)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="Footer wave" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:1f6feb,55:123056,100:0b1220&height=110&section=footer" width="100%" alt="Footer" />
