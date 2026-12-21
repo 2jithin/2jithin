@@ -11,12 +11,11 @@
     <img src="https://img.shields.io/badge/Portfolio-2jithin.github.io-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=2jithin&style=for-the-badge&color=1f6feb&label=Profile+Views" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/2jithin?style=for-the-badge&color=1f6feb&label=Followers" alt="GitHub followers" />
 </p>
 
 <p>
   <strong>AWS · Azure · Kubernetes · Terraform · OpenTofu · Pulumi</strong><br/>
-  <strong>GitOps · AI Agentic · MCP · RAG infra · Observability</strong>
+  <strong>GitOps · AI Agentic · MCP · RAG infra · Elasticsearch · Observability</strong>
 </p>
 
 </div>
@@ -27,7 +26,7 @@
 
 I build **platform foundations** that help product teams ship safely on **AWS** and **Azure**. The work covers infrastructure-as-code, Kubernetes, delivery pipelines, host automation, and the security and cost signals that keep production healthy.
 
-I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** tool servers, **RAG** infrastructure, and the monitoring needed to keep model, retrieval, and tool-call paths reliable.
+I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** tool servers, **RAG** infrastructure, and the monitoring needed to keep model, retrieval, and tool-call paths reliable. **Elasticsearch** supports search, log analytics, and RAG retrieval on that platform.
 
 <table>
   <tr>
@@ -53,16 +52,16 @@ I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** t
   <tr>
     <td width="50%" valign="top">
       <strong>AI agentic, MCP, and RAG</strong><br/>
-      In-cluster agent platforms with MCP tools, OpenAI-compatible LLM serving, and RAG infra for retrieval, embeddings, and vector storage.
+      In-cluster agent platforms with MCP tools, OpenAI-compatible LLM serving, and RAG infra for retrieval, embeddings, and vector storage, including Elasticsearch.
     </td>
     <td width="50%" valign="top">
       <strong>Security, cost, and observability</strong><br/>
-      FinOps and SecOps as platform features, plus Prometheus, Grafana, OpenTelemetry, Datadog, and Dynatrace for reliability and AI workload monitoring.
+      FinOps and SecOps as platform features, plus Prometheus, Grafana, Elasticsearch, OpenTelemetry, Datadog, and Dynatrace for reliability, search, logs, and AI workload monitoring.
     </td>
   </tr>
 </table>
 
-**Focus areas:** Platform Engineering · Kubernetes · GitOps · Multi-cloud IaC · AI Agentic · MCP · RAG infrastructure · AI monitoring · Pipeline YAML · Linux and Windows automation · Cloud Security · Observability
+**Focus areas:** Platform Engineering · Kubernetes · GitOps · Multi-cloud IaC · AI Agentic · MCP · RAG infrastructure · Elasticsearch · AI monitoring · Pipeline YAML · Linux and Windows automation · Cloud Security · Observability
 
 ---
 
@@ -103,7 +102,7 @@ I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** t
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/mcp.svg" height="48" alt="MCP" />
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/ollama.svg" height="48" alt="Ollama" />
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/openai.svg" height="48" alt="OpenAI-compatible LLM APIs" />
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,postgres,redis" alt="AI and RAG platform" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,postgres,redis,elasticsearch" alt="AI and RAG platform" /></a>
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/helm.svg" height="48" alt="Helm" />
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/pulumi.svg" height="48" alt="Pulumi" />
 </p>
@@ -115,7 +114,7 @@ I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** t
 **Observability and AI monitoring**
 
 <p>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Observability" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" alt="Observability" /></a>
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/opentelemetry.svg" height="48" alt="OpenTelemetry" />
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/dynatrace.svg" height="48" alt="Dynatrace" />
   <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog" />
