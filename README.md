@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b1220,45:123056,100:1f6feb&height=210&section=header&text=Jithin%20C&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Platform%20DevOps%20%7C%20Cloud%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Jithin C — Platform DevOps | Cloud Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b1220,45:123056,100:1f6feb&height=210&section=header&text=Jithin%20C&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Platform%20DevOps%20%7C%20Cloud%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Jithin C — Platform DevOps | Cloud Engineer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=650&color=58A6FF&center=true&vCenter=true&width=780&lines=Platform+Engineering;Kubernetes+%26+GitOps;IaC%3A+Terraform+%2C+OpenTofu+%26+Pulumi;Linux+%26+Windows+Automation;Pipeline+YAML+%26+GitHub+Actions;Cloud+Security+%26+Observability" alt="Typing animation" />
