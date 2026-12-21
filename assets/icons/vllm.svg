@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" fill="none">
+  <title>vLLM</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <path fill="#F5B400" d="M58 78h66v112L58 78Z"/>
+  <path fill="#4C9BFF" d="M132 190h58l22-122-58 28v94Z"/>
+</svg>

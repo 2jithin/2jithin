@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b1220,45:123056,100:1f6feb&height=210&section=header&text=Jithin%20C&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Platform%20DevOps%20%7C%20Cloud%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Jithin C — Platform DevOps | Cloud Engineer" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=650&color=58A6FF&center=true&vCenter=true&width=780&lines=Platform+Engineering;Kubernetes+%26+GitOps;IaC%3A+Terraform+%2C+OpenTofu+%26+Pulumi;AI+Agentic+Systems+%26+MCP;RAG+Infra+%26+AI+Monitoring;Linux+%26+Windows+Automation;Pipeline+YAML+%26+GitHub+Actions;Cloud+Security+%26+Observability" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=650&color=58A6FF&center=true&vCenter=true&width=780&lines=Platform+Engineering;Kubernetes+%26+GitOps;IaC%3A+Terraform+%2C+OpenTofu+%26+Pulumi;AI+Agentic+Systems+%26+MCP;vLLM+%26+LangGraph;RAG+Infra+%26+AI+Monitoring;Linux+%26+Windows+Automation;Pipeline+YAML+%26+GitHub+Actions;Cloud+Security+%26+Observability" alt="Typing animation" />
 </a>
 
 <p>
@@ -15,7 +15,7 @@
 
 <p>
   <strong>AWS · Azure · Kubernetes · Terraform · OpenTofu · Pulumi</strong><br/>
-  <strong>GitOps · AI Agentic · MCP · RAG infra · Elasticsearch · Observability</strong>
+  <strong>GitOps · AI Agentic · MCP · vLLM · LangGraph · RAG infra · Elasticsearch · Observability</strong>
 </p>
 
 </div>
@@ -26,7 +26,7 @@
 
 I build **platform foundations** that help product teams ship safely on **AWS** and **Azure**. The work covers infrastructure-as-code, Kubernetes, delivery pipelines, host automation, and the security and cost signals that keep production healthy.
 
-I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** tool servers, **RAG** infrastructure, and the monitoring needed to keep model, retrieval, and tool-call paths reliable. **Elasticsearch** supports search, log analytics, and RAG retrieval on that platform.
+I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** tool servers, **vLLM** and Ollama model serving, **LangGraph** / **LangChain** agent orchestration, **RAG** infrastructure, and the monitoring needed to keep model, retrieval, and tool-call paths reliable. **PostgreSQL with pgvector** and **Elasticsearch** cover embeddings, vector search, logs, and retrieval.
 
 <table>
   <tr>
@@ -52,7 +52,7 @@ I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** t
   <tr>
     <td width="50%" valign="top">
       <strong>AI agentic, MCP, and RAG</strong><br/>
-      In-cluster agent platforms with MCP tools, OpenAI-compatible LLM serving, and RAG infra for retrieval, embeddings, and vector storage, including Elasticsearch.
+      In-cluster agent platforms with MCP tools, vLLM / Ollama serving, LangGraph and LangChain orchestration, and RAG infra on PostgreSQL/pgvector and Elasticsearch.
     </td>
     <td width="50%" valign="top">
       <strong>Security, cost, and observability</strong><br/>
@@ -61,7 +61,7 @@ I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** t
   </tr>
 </table>
 
-**Focus areas:** Platform Engineering · Kubernetes · GitOps · Multi-cloud IaC · AI Agentic · MCP · RAG infrastructure · Elasticsearch · AI monitoring · Pipeline YAML · Linux and Windows automation · Cloud Security · Observability
+**Focus areas:** Platform Engineering · Kubernetes · GitOps · Multi-cloud IaC · AI Agentic · MCP · vLLM · LangGraph · RAG infrastructure · PostgreSQL / pgvector · Elasticsearch · AI monitoring · Pipeline YAML · Linux and Windows automation · Cloud Security · Observability
 
 ---
 
@@ -96,13 +96,35 @@ I also configure **private AI platforms** on Kubernetes: agentic chat, **MCP** t
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/argocd.svg" height="48" alt="Argo CD" />
 </p>
 
-**AI agentic, MCP, and RAG infrastructure**
+**Model serving**
+
+<p>
+  <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/vllm.svg" height="48" alt="vLLM" />
+  <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/ollama.svg" height="48" alt="Ollama" />
+  <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/openai.svg" height="48" alt="OpenAI-compatible LLM APIs" />
+</p>
+
+**Agents, MCP, and orchestration**
 
 <p>
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/mcp.svg" height="48" alt="MCP" />
-  <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/ollama.svg" height="48" alt="Ollama" />
-  <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/openai.svg" height="48" alt="OpenAI-compatible LLM APIs" />
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi,docker,kubernetes,postgres,redis,elasticsearch" alt="AI and RAG platform" /></a>
+  <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/langgraph.svg" height="48" alt="LangGraph" />
+  <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/langchain.svg" height="48" alt="LangChain" />
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,fastapi" alt="Python and FastAPI" /></a>
+</p>
+
+**RAG, search, and vector storage**
+
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,redis,elasticsearch" alt="PostgreSQL pgvector, Redis, and Elasticsearch" /></a>
+</p>
+
+PostgreSQL with **pgvector** for embeddings and vector search, Redis for cache and session state, and Elasticsearch for retrieval, logs, and search.
+
+**AI platform runtime**
+
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="AI runtime" /></a>
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/helm.svg" height="48" alt="Helm" />
   <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/pulumi.svg" height="48" alt="Pulumi" />
 </p>
