@@ -14,7 +14,10 @@
   <img src="https://img.shields.io/github/followers/2jithin?style=for-the-badge&color=1f6feb&label=Followers" alt="GitHub followers" />
 </p>
 
-<p><strong>AWS · Azure · Kubernetes · Terraform · OpenTofu · Pulumi · GitHub Actions · Linux · Windows</strong></p>
+<p>
+  <strong>AWS · Azure · Kubernetes · Terraform · OpenTofu · Pulumi</strong><br/>
+  <strong>GitHub Actions · Pipeline YAML · Linux · Windows · Rust</strong>
+</p>
 
 </div>
 
