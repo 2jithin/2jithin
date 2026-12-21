@@ -55,7 +55,7 @@ I build **platform foundations** that help product teams ship safely on **AWS** 
     </td>
     <td width="50%" valign="top">
       <strong>Observability</strong><br/>
-      Prometheus, Grafana, and Datadog for reliability, alerting, and incident response.
+      Prometheus, Grafana, Datadog, and Dynatrace for reliability, alerting, and incident response.
     </td>
   </tr>
 </table>
@@ -84,7 +84,7 @@ I build **platform foundations** that help product teams ship safely on **AWS** 
 <p>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=terraform,ansible" alt="IaC" /></a>
   <img src="https://img.shields.io/badge/OpenTofu-FFDA18?style=for-the-badge&logo=opentofu&logoColor=black" alt="OpenTofu" />
-  <img src="https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white" alt="Pulumi" />
+  <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/pulumi.svg" height="48" alt="Pulumi" />
 </p>
 
 **Pipelines, YAML, and GitOps**
@@ -103,6 +103,7 @@ I build **platform foundations** that help product teams ship safely on **AWS** 
 
 <p>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Observability" /></a>
+  <img src="https://raw.githubusercontent.com/2jithin/2jithin/main/assets/icons/dynatrace.svg" height="48" alt="Dynatrace" />
   <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog" />
 </p>
 
