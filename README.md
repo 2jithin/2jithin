@@ -40,24 +40,38 @@ I design and operate **platform foundations** that let product teams ship safely
 
 **Containers and orchestration**
 
-[![Containers](https://skillicons.dev/icons?i=docker,kubernetes,helm,nginx)](https://skillicons.dev)
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx" alt="Containers" /></a>
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
+</p>
 
 **IaC and configuration**
 
-[![IaC](https://skillicons.dev/icons?i=terraform,pulumi,ansible)](https://skillicons.dev)
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=terraform,ansible" alt="IaC" /></a>
+  <img src="https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white" alt="Pulumi" />
+</p>
 
 **CI/CD and GitOps**
 
-[![CI/CD](https://skillicons.dev/icons?i=jenkins,githubactions,argocd)](https://skillicons.dev)
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=jenkins,githubactions" alt="CI/CD" /></a>
+  <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
+</p>
 
 **Observability**
 
-[![Observability](https://skillicons.dev/icons?i=prometheus,grafana,datadog)](https://skillicons.dev)
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Observability" /></a>
+  <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog" />
+</p>
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=python,go,bash,java)](https://skillicons.dev)
-<img src="https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white" alt="Groovy" />
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,go,bash,java" alt="Languages" /></a>
+  <img src="https://img.shields.io/badge/Groovy-4298B8?style=for-the-badge&logo=apachegroovy&logoColor=white" alt="Groovy" />
+</p>
 
 ---
 
@@ -79,7 +93,7 @@ I design and operate **platform foundations** that let product teams ship safely
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=2jithin&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=2jithin&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2jithin&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=2jithin&hide_border=true&theme=tokyonight" alt="GitHub streak" />
