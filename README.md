@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0b1220,45:123056,100:1f6feb&height=210&section=header&text=Jithin%20C&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Platform%20DevOps%20%7C%20Cloud%20Engineer&descAlignY=58&descSize=20" width="100%" alt="Jithin C — Platform DevOps | Cloud Engineer" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=650&color=58A6FF&center=true&vCenter=true&width=780&lines=Platform+Engineering;Kubernetes+%26+GitOps;IaC%3A+Terraform+%2C+OpenTofu+%26+Pulumi;AI+Agentic+Systems+%26+MCP;RAG+Infra+%26+AI+Monitoring;Linux+%26+Windows+Automation;Cloud+Security+%26+Observability" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=650&color=58A6FF&center=true&vCenter=true&width=780&lines=Platform+Engineering;Kubernetes+%26+GitOps;IaC%3A+Terraform+%2C+OpenTofu+%26+Pulumi;AI+Agentic+Systems+%26+MCP;RAG+Infra+%26+AI+Monitoring;Linux+%26+Windows+Automation;Pipeline+YAML+%26+GitHub+Actions;Cloud+Security+%26+Observability" alt="Typing animation" />
 </a>
 
 <p>
@@ -11,6 +11,7 @@
     <img src="https://img.shields.io/badge/Portfolio-2jithin.github.io-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=2jithin&style=for-the-badge&color=1f6feb&label=Profile+Views" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/2jithin?style=for-the-badge&color=1f6feb&label=Followers" alt="GitHub followers" />
 </p>
 
 <p>
