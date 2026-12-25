@@ -157,14 +157,16 @@ PostgreSQL with **pgvector** for embeddings and vector search, Redis for cache a
 
 | Project | What it demonstrates |
 | --- | --- |
-| [GitOps-Platform](https://github.com/2jithin/GitOps-Platform) | Cluster GitOps layout with Helm charts, cluster config, and declarative workload manifests |
+| [pulumi-aks-gitops](https://github.com/2jithin/pulumi-aks-gitops) | Pulumi AKS platform with Argo CD deploying an Ollama model-server Helm chart and workload identity |
+| [aks-llm-gateway](https://github.com/2jithin/aks-llm-gateway) | Policy gateway for shared LLM backends: team keys, model allow-lists, rate limits, and Prometheus metrics |
+| [azure-finops-mcp](https://github.com/2jithin/azure-finops-mcp) | Read-only MCP server that answers cloud-cost questions with Decimal math and ledger row evidence |
 | [mcp-agent-finOps-SecOps](https://github.com/2jithin/mcp-agent-finOps-SecOps) | Private in-cluster agentic platform on AKS: Open WebUI, Ollama, and MCP tools for Azure FinOps and SecOps |
-| [azureBlueGreenMultiCluster](https://github.com/2jithin/azureBlueGreenMultiCluster) | Kubernetes blue/green delivery across clusters with Layer 7 traffic control |
+| [GitOps-Platform](https://github.com/2jithin/GitOps-Platform) | Cluster GitOps layout with Helm charts, cluster config, and declarative workload manifests |
 | [ingresscontroller-nginx](https://github.com/2jithin/ingresscontroller-nginx) | NGINX Ingress Controller routing: host/path rules, TLS, and service exposure |
 | [tf-aws](https://github.com/2jithin/tf-aws) | Terraform AWS VPC with public/private subnets, IGW, NAT, and EC2 |
-| [ansiblejenkins](https://github.com/2jithin/ansiblejenkins) | Ansible playbook automation for Jenkins installation and host setup |
-| [Project_TAAJK](https://github.com/2jithin/Project_TAAJK) | Terraform AWS environment with VPC, bastion, and Docker-ready compute |
-| [az-ha-setup](https://github.com/2jithin/az-ha-setup) | Terraform Azure baseline: resource group, VNet, load balancer, and VM |
+| [ansiblejenkins](https://github.com/2jithin/ansiblejenkins) | Ansible playbook that installs Java and Jenkins on target hosts |
+| [Project_TAAJK](https://github.com/2jithin/Project_TAAJK) | Terraform AWS VPC with a bastion host and a Docker-ready EC2 instance |
+| [az-ha-setup](https://github.com/2jithin/az-ha-setup) | Terraform Azure resource group, VNet, load balancer, public IP, and VM |
 
 ---
 
